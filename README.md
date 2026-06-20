@@ -10,6 +10,8 @@ Fig. Overview of the proposed method GeoInfoNet.
 Levir_CS(34.42G with 7z format) is available in BaiduDisk: [BaiduDisk](https://pan.baidu.com/s/1AMf9_7RYZyGHDTQcGfFLHA) (extracting code：bf1v)  
 Levir_CS(5182.9G) full resolution is also available in BaiduDisk: [BaiduDisk](https://pan.baidu.com/s/1YDgwGJ9ZTVvDNq-iEnh5ZA) (extracting code：2zyi)  
 
+> **Note:** Baidu Disk is currently the only available host for this dataset, which can be inaccessible outside mainland China or without a Baidu account. If anyone has set up a mirror (Google Drive, OneDrive, academictorrents, etc.), please share it via PR.
+
 ## Requirements
 * Python 3.6
 * Pytorch 1.0+ & CUDA&CUDNN with corresponding version
